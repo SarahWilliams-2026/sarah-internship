@@ -8556,7 +8556,7 @@ object {
 
 /* ================================================== */
 
-/* overide bootstrap */
+/* override bootstrap */
 
 /* ================================================== */
 
@@ -15155,7 +15155,7 @@ a.btn-slider:hover {
   margin: 0 6px;
   display: inline-block;
   zoom: 1;
-  *display: inline;
+  display: inline;
 }
 
 .testi-slider .flex-control-paging li a {
@@ -15470,6 +15470,40 @@ img {
   .container-md,
   .container-sm {
     min-width: 95%;
+  }
+}
+
+/* hot collections */
+
+.hot-collections {
+  padding: 0 24px;
+}
+
+.collection-slide {
+  box-sizing: border-box;
+  padding: 0 10px; /* Space between cards */
+}
+
+.collection-card {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Smaller screens */
+@media (max-width: 768px) {
+  .hot-collections {
+    padding: 0 16px;
+  }
+
+  .collection-slide {
+    padding: 0 6px;
+  }
+}
+
+/* Phones */
+@media (max-width: 480px) {
+  .hot-collections {
+    padding: 0 12px;
   }
 }
 
